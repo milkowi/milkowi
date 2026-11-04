@@ -1,7 +1,7 @@
 <p align="center">
     <img src="https://64.media.tumblr.com/676796bb8e2dcf449499d2dfc9858e29/162a4ff3092dcfc1-1c/s1280x1920/50ca579fd49025492a07633dcdce56c05b4f5fec.pnj" width=100%>
 </p>
-<img align="left" width="600" src="https://64.media.tumblr.com/913b3ccff287f22ad1ca73a97048ab91/f81f185dd69064b6-10/s1280x1920/8c4dbdc2ac019d4bd463dade104044986723d35b.gifv" style="margin-right: 20px;" />
+<img align="left" width="500" src="https://64.media.tumblr.com/913b3ccff287f22ad1ca73a97048ab91/f81f185dd69064b6-10/s1280x1920/8c4dbdc2ac019d4bd463dade104044986723d35b.gifv" style="margin-right: 20px;" />
 <div align="right">
     <p align="center">
        <p align="center">
@@ -37,9 +37,8 @@
     <img src="https://64.media.tumblr.com/1e8e54c4e6adb888677b1bde3f45347f/95b3cabaade7973f-fa/s100x200/88080028ebc9591a769901f9348e0a961effdf50.pnj">
     <img src="https://64.media.tumblr.com/5837bd12fec084a5646d09e9ae12e6df/ba03e435202a12ad-f3/s100x200/ffb6696efe7227f3ef36bc7385eb791c63fd8742.gifv">
     <img src="https://64.media.tumblr.com/8d8cf8e809679a187c789007efbbe2db/95b3cabaade7973f-23/s100x200/0a5d48c06ca15dc15dca787b1d3617f96f6eb773.pnj">
-    <img src="https://64.media.tumblr.com/7008fa7c7ca5b5b4afc0f0af3f1e377f/ba03e435202a12ad-3c/s100x200/4767a9c1577b4984d47e338aafa008b64a15942c.gifv">
 </p>
-<img align="right" width="600" src="https://64.media.tumblr.com/00b391ac085e05bb0f7b68a70862b0db/f81f185dd69064b6-b4/s1280x1920/04c00494e25f2d5506902db8a43777d5916cf248.gifv" style="margin-right: 20px;" />
+<img align="right" width="500" src="https://64.media.tumblr.com/00b391ac085e05bb0f7b68a70862b0db/f81f185dd69064b6-b4/s1280x1920/04c00494e25f2d5506902db8a43777d5916cf248.gifv" style="margin-right: 20px;" />
     <div align="left">
         <p align="center">
             ‿̩͙‿ ༺ ♰ ༻ ‿̩͙‿<img src="https://64.media.tumblr.com/888492afd3877af57d7923470813ad20/7f3db441ed667f5b-03/s540x810/8f01f31bb0fed35770187a7f089a1274f44ac658.gifv"width=170>‿̩͙‿ ༺ ♰ ༻ ‿̩͙‿
