@@ -1,7 +1,7 @@
 <p align="center">
-    <img src="https://64.media.tumblr.com/18e5314749c496db2b5d7749988991b0/8a431cfaad840237-03/s2048x3072/2bb1a54fdef5f3042d8222232892833e647313fc.pnj" width=1500 height=330>
+    <img src="https://64.media.tumblr.com/676796bb8e2dcf449499d2dfc9858e29/162a4ff3092dcfc1-1c/s1280x1920/50ca579fd49025492a07633dcdce56c05b4f5fec.pnj" width=100%>
 </p>
-<img align="left" width="400" src="https://64.media.tumblr.com/cea4332141a862965161c6bba5aba817/7ae07107251ee2a3-cc/s1280x1920/a80d4fd7f2c4c893c3f74eb2ba6a6b6aaba38780.pnj" style="margin-right: 20px;" />
+<img align="left" width="600" src="https://64.media.tumblr.com/913b3ccff287f22ad1ca73a97048ab91/f81f185dd69064b6-10/s1280x1920/8c4dbdc2ac019d4bd463dade104044986723d35b.gifv" style="margin-right: 20px;" />
 <div align="right">
     <p align="center">
        <p align="center">
@@ -14,35 +14,39 @@
           ׄ𝒔᥊͜𝟜𝕤ꝓ𝟟𝔰𝔁𝟠 ⟡ ݁₊ . 𝙼𝓲𝓵𝓴𝓸𝔀𝓲·˚ ༘ Ȋ𝔰𝓯ꝓ
         </p>
         <p align="center">
-            <img src="https://64.media.tumblr.com/7b8c249644300a485115e37ff48a5a17/7ae07107251ee2a3-fa/s400x600/4750b39019952868f3ff5ee30674f8d2ecb57363.pnj">
+            <img src="https://64.media.tumblr.com/da6b87863086848323d2008457003a21/d9ee92f4f83d343e-78/s250x400/6587efc782f9f25894e0f549528d7d8bf8c934f4.gifv">
         </p>
         <p align="center">
             ༉‧₊˚. 𝟭𝟠 ყ.ꪮ.  ̗̀➛ <img src="https://64.media.tumblr.com/0668a75d324d3a22194d37ab936f4542/86295c30fdf5d8ba-ac/s75x75_c1/e9eca99360040c69a0a9ac824dc8fe97a285091c.webp"> ✧.* Cׄჩִִꪮℓ︩︪ꫀׄׄꭉׄȊᥴ
         </p>
         <p align="center">
-            ‎ ‧₊˚ 𓂃౨ৎ<img src="https://64.media.tumblr.com/3a7fcd1973a590016f1d0ffbed82c293/7ae07107251ee2a3-98/s1280x1920/f40f6b35cb4bcb18a6593074fb33abfd463009fb.pnj" width=120>౨ৎ𓂃 ˚₊‧
+            <img src="https://64.media.tumblr.com/d5e43118907154296e2e68938ec9e0b6/ad44fddd2cb13995-94/s1280x1920/63be5ad3d107775b120cfe80c73d6e7b87a6e805.pnj" width=390>
+        </p>
+        <p align="center">
+            ‎ ‧₊˚ 𓂃౨ৎ<img src="https://64.media.tumblr.com/af22ca24bb09bf130ed3e50e67810984/7f3db441ed667f5b-ca/s1280x1920/cf7e4afee7035a962d240197fe6e322cb8e90e8a.gifv" width=170>౨ৎ𓂃 ˚₊‧
         </p>
     </p>
 </div>
 <br clear="all" />
 <p align="center">
-    <img src="https://64.media.tumblr.com/915e0d467b118d5f24d906b332774625/95fa88d9212e83eb-25/s100x200/70785a92d2320861c7799d41570a3a63b58bc845.pnj">
-    <img src="https://64.media.tumblr.com/a0a9abed95f47bc2e7cfb1643dbf9ef1/b1b6c11a75f99e62-cc/s100x200/88b43cac679068b11ebb38857dfda281f066f693.pnj">
-    <img src="https://64.media.tumblr.com/bfef3b6b07af1e1810fcad82ab92f56e/695c8da0d717b12b-07/s100x200/b91801e3567f91d7c7aa40967699f4686a334521.pnj">
-    <img src="https://64.media.tumblr.com/7dbadba09fe6727fc14673ff65807fa7/85ef8ee6be074337-71/s100x200/8ab9a9c3e5e379af16a9f487ac7ba1358ce7ed7c.pnj">
-    <img src="https://64.media.tumblr.com/88b9e1302495a269a307b55f629b66af/b1b6c11a75f99e62-c0/s100x200/9c40f65beb2a4dfbb9750c29810cb886f585fdce.pnj">
-    <img src="https://64.media.tumblr.com/479003b06737f0b4ef06bb9383fa13cd/695c8da0d717b12b-3e/s100x200/ce95e2211deef48de5887fe7af62cff6c74cf9e5.pnj">
-    <img src="https://64.media.tumblr.com/abd18db374e1a92195d714e33d864338/e1e7cbf323ebf43b-62/s100x200/ca92ae90d78bd67eb1dde9dfb600fbe1c1c6a79d.pnj">
-    <img src="https://64.media.tumblr.com/91ad050cc8b8c601cb87661f98a3d894/485ba55c00309025-49/s100x200/7fb3069f3b058078ecc06ee26fd31e1137cbcf4b.pnj">
+    <img src="https://64.media.tumblr.com/85a11964d66b5f8828ada9e0911197cf/ba03e435202a12ad-36/s100x200/f386520a1bb312ab22382beddf366bb70786bb2f.gifv">
+    <img src="https://64.media.tumblr.com/6c7b6dbc9e120d03459a48ebf0fa6cef/95b3cabaade7973f-9b/s100x200/b8311dfec7a5cdb46d3de43fe332158cbbf275b3.pnj">
+    <img src="https://64.media.tumblr.com/6d2c73cd61de2dbcdd9815b57a2c4769/ba03e435202a12ad-f5/s100x200/83ff5564f2cd16704140ab45136852eba85f750c.gifv">
+    <img src="https://64.media.tumblr.com/2179b041c589908078328262d79e718b/95b3cabaade7973f-51/s100x200/6837ef36c2c797f55e52c8aa8b27251499c7f7c9.pnj">
+    <img src="https://64.media.tumblr.com/8f8b5d516c041eaf98b14afc7b188b22/ba03e435202a12ad-8c/s100x200/81789cf2d94d47bcea4034e502ec3f853ee5651f.gifv">
+    <img src="https://64.media.tumblr.com/1e8e54c4e6adb888677b1bde3f45347f/95b3cabaade7973f-fa/s100x200/88080028ebc9591a769901f9348e0a961effdf50.pnj">
+    <img src="https://64.media.tumblr.com/5837bd12fec084a5646d09e9ae12e6df/ba03e435202a12ad-f3/s100x200/ffb6696efe7227f3ef36bc7385eb791c63fd8742.gifv">
+    <img src="https://64.media.tumblr.com/8d8cf8e809679a187c789007efbbe2db/95b3cabaade7973f-23/s100x200/0a5d48c06ca15dc15dca787b1d3617f96f6eb773.pnj">
+    <img src="https://64.media.tumblr.com/7008fa7c7ca5b5b4afc0f0af3f1e377f/ba03e435202a12ad-3c/s100x200/4767a9c1577b4984d47e338aafa008b64a15942c.gifv">
 </p>
-<img align="right" width="400" src="https://64.media.tumblr.com/edf07ceb846b935c7b6a2f48ec2e87b8/7ae07107251ee2a3-80/s1280x1920/dfd10f810e80d5056871aff390a866790350f1e1.pnj" style="margin-right: 20px;" />
+<img align="right" width="600" src="https://64.media.tumblr.com/00b391ac085e05bb0f7b68a70862b0db/f81f185dd69064b6-b4/s1280x1920/04c00494e25f2d5506902db8a43777d5916cf248.gifv" style="margin-right: 20px;" />
     <div align="left">
         <p align="center">
-            ‿̩͙‿ ༺ ♰ ༻ ‿̩͙‿<img src="https://64.media.tumblr.com/638f86e101331e8bc1bc6d4dcbcd9538/7ae07107251ee2a3-1b/s2048x3072/c027227a2c953911ff6f53776c43758a81b976a4.pnj"width=120>‿̩͙‿ ༺ ♰ ༻ ‿̩͙‿
+            ‿̩͙‿ ༺ ♰ ༻ ‿̩͙‿<img src="https://64.media.tumblr.com/888492afd3877af57d7923470813ad20/7f3db441ed667f5b-03/s540x810/8f01f31bb0fed35770187a7f089a1274f44ac658.gifv"width=170>‿̩͙‿ ༺ ♰ ༻ ‿̩͙‿
         </p>
         <p align="center">
             <img src="https://64.media.tumblr.com/978ed94ce54b20199952c349f3635169/d5841575587c19a2-45/s100x200/4b2f744ecce889fae4d3d49451d469161c05f4c9.gifv" width=17>
-                𝑭𐐼ִռִׄɗִִׄꪮനs: Aִℓ𝖏𝒆𝜼 sׄƚ࣪α𝓰𝒆, 𝒎𝖏ℓ𝓰𝓻α𝒎𝒎, Hò𝜼ꝅα𝖏: Sׄƚ࣪α𝓻 Rα𝖏ℓ, ᨢִα𝜼𝓰 ᕷ𝓻ꫀׄα𝒎! òມ𝓻 𝜼òׄƚ࣪ꫀׄs α𝜼ᕷ ꫀׄׄƚ࣪𝙘...
+                𝑭𐐼ִռִׄɗִִׄꪮനs: 𝒎𝖏ℓ𝓰𝓻α𝒎𝒎, Aִℓ𝖏𝒆𝜼 sׄƚ࣪α𝓰𝒆, Hò𝜼ꝅα𝖏: Sׄƚ࣪α𝓻 Rα𝖏ℓ, ᨢִα𝜼𝓰 ᕷ𝓻ꫀׄα𝒎! òມ𝓻 𝜼òׄƚ࣪ꫀׄs α𝜼ᕷ ꫀׄׄƚ࣪𝙘...
         </p>
         <p align="center">
             𓏲*ੈ✩‧₊𓇼
@@ -51,19 +55,18 @@
             𝑫𝜼𝖏: ꝓꫀׄòꝓℓꫀׄ ມ𝜼ᕷꫀׄ𝓻 𝟙𝟞 𐒋.ò., ׄƚ࣪𝓻α𝜼s.
         </p>
         <p align="center">
-            <img src="https://64.media.tumblr.com/68ea2086712163235a12887b0dd32185/e5e0ead5904cab8a-c3/s400x600/d54b1086efdcc3644b5f2f669d0ea1f41ab6cfba.pnj">
+            <img src="https://64.media.tumblr.com/a3d7a5f0939523d24ff5149ac6497d37/ad44fddd2cb13995-71/s1280x1920/984310bfa523321bc9eb2bde8bb6b9cda0fc52e5.pnj" width=390>
         </p>
         <p align="center">
-            𐔌  　 ⁺　﹒ <img src="https://64.media.tumblr.com/0d5dd87cc9b493ccf09757093810817c/7ae07107251ee2a3-59/s1280x1920/9147dfc7cebec3fff435dc9bd86eeca2cfb1e55d.pnj"width=120> . ⠀ ⠀ ཐིཋྀ ⠀ ⭒
+            𐔌  　 ⁺　﹒ <img src="https://64.media.tumblr.com/8c9658918b7441e8394b14df7cd50737/7f3db441ed667f5b-21/s1280x1920/033833eba518bf3d557dff9a12ddefcea1979abc.gifv"width=170> . ⠀ ⠀ ཐིཋྀ ⠀ ⭒
         </p>
         <p align="center">
             ׄ✧. ┊ ⁭ <img src="https://64.media.tumblr.com/f3a411a37f820e06050b157a56a4b245/650b905690781a76-3c/s75x75_c1/8e436e84dd7e4c0b943bb8857c04918b1add2c17.gifv">⁭ ⁭ ⁭ƚ࣪ꫀׄ𝔁ƚ࣪ 𝒎ꫀׄ ꝓℓs!!
         </p>
         <p align="center">
-            <img src="https://64.media.tumblr.com/7854d16f81b7ec5c509182e0e3fd8c3f/8d1ef8405263db0e-3e/s250x400/4043bb9c04e7d0089d8e4f44513d7146b0a2a4de.pnj" width=100>
-            <img src="https://64.media.tumblr.com/222c0aad8346037c42eb9fd05953df58/85ef8ee6be074337-90/s100x200/babbb8e47b23145cae914ca4eeaa5ff78348963b.gifv">
-            <img src="https://64.media.tumblr.com/58a2d0a56f4dd8820c51c3e13ff3fc60/8d1ef8405263db0e-ae/s250x400/09a0f4bc7e0044c8b64b8bcd84fae4ed1575ab53.pnj"width=100>
-            <img src="https://64.media.tumblr.com/6376340a310c537871429047c67b8842/85ef8ee6be074337-e3/s100x200/7a63432aa690f1513cadaa08f4d3d084c0ca09fe.gifv">
+            <img src="https://64.media.tumblr.com/0567b2214d2733b33cca7b16674cb415/95b3cabaade7973f-5d/s100x200/6ab9c574797fb342de4af0fa71f2fa1e2259d0a7.pnj">
+            <img src="https://64.media.tumblr.com/67e1233c76ea419b6c930a5e3414a5c2/ba03e435202a12ad-86/s100x200/37c6dc275b4e6d1073fa86e53e8426b4394b6bfd.gifv">
+            <img src="https://64.media.tumblr.com/8a898bf173b596ec3365e0e9371f623b/95b3cabaade7973f-45/s100x200/0e24c5358f8adb4cb7e798ed5578eb24227b483b.pnj">
         </p>
         <p align="center">
             <a href="milkowi.atabook.org" style="color: #8B0000;">
