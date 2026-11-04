@@ -20,7 +20,7 @@
             ༉‧₊˚. 𝟭𝟠 ყ.ꪮ.  ̗̀➛ <img src="https://64.media.tumblr.com/0668a75d324d3a22194d37ab936f4542/86295c30fdf5d8ba-ac/s75x75_c1/e9eca99360040c69a0a9ac824dc8fe97a285091c.webp"> ✧.* Cׄჩִִꪮℓ︩︪ꫀׄׄꭉׄȊᥴ
         </p>
         <p align="center">
-            <img src="https://64.media.tumblr.com/d5e43118907154296e2e68938ec9e0b6/ad44fddd2cb13995-94/s1280x1920/63be5ad3d107775b120cfe80c73d6e7b87a6e805.pnj" width=350>
+            <img src="https://64.media.tumblr.com/d5e43118907154296e2e68938ec9e0b6/ad44fddd2cb13995-94/s1280x1920/63be5ad3d107775b120cfe80c73d6e7b87a6e805.pnj" width=200>
         </p>
         <p align="center">
             ‎ ‧₊˚ 𓂃౨ৎ<img src="https://64.media.tumblr.com/af22ca24bb09bf130ed3e50e67810984/7f3db441ed667f5b-ca/s1280x1920/cf7e4afee7035a962d240197fe6e322cb8e90e8a.gifv" width=170>౨ৎ𓂃 ˚₊‧
@@ -54,7 +54,7 @@
             𝑫𝜼𝖏: ꝓꫀׄòꝓℓꫀׄ ມ𝜼ᕷꫀׄ𝓻 𝟙𝟞 𐒋.ò., ׄƚ࣪𝓻α𝜼s.
         </p>
         <p align="center">
-            <img src="https://64.media.tumblr.com/a3d7a5f0939523d24ff5149ac6497d37/ad44fddd2cb13995-71/s1280x1920/984310bfa523321bc9eb2bde8bb6b9cda0fc52e5.pnj" width=350>
+            <img src="https://64.media.tumblr.com/a3d7a5f0939523d24ff5149ac6497d37/ad44fddd2cb13995-71/s1280x1920/984310bfa523321bc9eb2bde8bb6b9cda0fc52e5.pnj" width=200>
         </p>
         <p align="center">
             𐔌  　 ⁺　﹒ <img src="https://64.media.tumblr.com/8c9658918b7441e8394b14df7cd50737/7f3db441ed667f5b-21/s1280x1920/033833eba518bf3d557dff9a12ddefcea1979abc.gifv"width=170> . ⠀ ⠀ ཐིཋྀ ⠀ ⭒
