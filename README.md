@@ -41,7 +41,7 @@
 <img align="right" width="500" src="https://64.media.tumblr.com/00b391ac085e05bb0f7b68a70862b0db/f81f185dd69064b6-b4/s1280x1920/04c00494e25f2d5506902db8a43777d5916cf248.gifv" style="margin-right: 20px;" />
     <div align="left">
         <p align="center">
-            ‿̩͙‿ ༺ ♰ ༻ ‿̩͙‿<img src="https://64.media.tumblr.com/888492afd3877af57d7923470813ad20/7f3db441ed667f5b-03/s540x810/8f01f31bb0fed35770187a7f089a1274f44ac658.gifv"width=170>‿̩͙‿ ༺ ♰ ༻ ‿̩͙‿
+            ‿̩͙‿<img src="https://64.media.tumblr.com/888492afd3877af57d7923470813ad20/7f3db441ed667f5b-03/s540x810/8f01f31bb0fed35770187a7f089a1274f44ac658.gifv"width=170>‿̩͙‿
         </p>
         <p align="center">
             <img src="https://64.media.tumblr.com/978ed94ce54b20199952c349f3635169/d5841575587c19a2-45/s100x200/4b2f744ecce889fae4d3d49451d469161c05f4c9.gifv" width=17>
