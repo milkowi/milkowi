@@ -68,7 +68,7 @@
             <img src="https://64.media.tumblr.com/8a898bf173b596ec3365e0e9371f623b/95b3cabaade7973f-45/s100x200/0e24c5358f8adb4cb7e798ed5578eb24227b483b.pnj">
         </p>
         <p align="center">
-            <a href="milkowi.atabook.org" style="color: #8B0000;">
+            <a href="https://milkowi.atabook.org" style="color: #8B0000;">
                 atabook
             </a>
 ᅠᅠ          ↶*ೃ✧˚. ❃ ↷ ˊ-ᅠᅠ
